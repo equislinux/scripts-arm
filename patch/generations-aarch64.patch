@@ -1,7 +1,7 @@
-diff --git a/install/helpers/xgen.sh b/install/helpers/xgen.sh
+diff --git a/legacy/xgen.sh b/legacy/xgen.sh
 index fb91ddb..0867e56 100755
---- a/install/helpers/xgen.sh
-+++ b/install/helpers/xgen.sh
+--- a/legacy/xgen.sh
++++ b/legacy/xgen.sh
 @@ -265,7 +265,8 @@ xgen_capture_kernel() {
      # cached pair ids so the shared ESP copy is recomputed from the new files.
      rm -f "$dest"/*.id
