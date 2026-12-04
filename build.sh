@@ -26,7 +26,7 @@ git clone -q --filter=blob:none --no-checkout "$SCRIPTS_URL" "$SCRIPTS_DIR"
 git -C "$SCRIPTS_DIR" checkout -q --detach "$PIN"
 
 echo "applying the aarch64 delta"
-patch --batch --forward --silent -p1 -d "$SCRIPTS_DIR" \
+patch --batch --forward --silent --no-backup-if-mismatch -p1 -d "$SCRIPTS_DIR" \
     -i "$SELF_DIR/patch/generations-aarch64.patch"
 
 # Derive the ARM package definition from the upstream one (same content,
